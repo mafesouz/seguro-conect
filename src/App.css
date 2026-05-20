@@ -1,0 +1,10 @@
+body, .min-h-screen {
+  background-color: #050505; /* Um preto ainda mais profundo */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), /* Overlay escuro para contraste */
+    url('caminho/para/imagem_nebulosa_deep_space.webp'), /* Imagem cósmica */
+    url('caminho/para/imagem_wireframes_carro_tech.webp'); /* Esquemas técnicos com linhas finas */
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: overlay, normal, soft-light; /* Mistura as camadas */
+}
